@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我们 - 造梦空间</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .page-header {
+            padding: 120px 24px 80px;
+            background: linear-gradient(135deg, rgba(108, 92, 231, 0.3), rgba(253, 203, 110, 0.15));
+            text-align: center;
+        }
+        .page-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .page-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .story-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .story-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .story-content h2 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 28px;
+            margin-bottom: 24px;
+        }
+        .story-content p {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+        .founder-section {
+            padding: 80px 24px;
+        }
+        .founder-card {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 48px;
+            align-items: start;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 48px;
+        }
+        .founder-avatar {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            margin: 0 auto 24px;
+        }
+        .founder-info h3 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        .founder-info .title {
+            font-size: 14px;
+            color: var(--primary-light);
+            margin-bottom: 20px;
+        }
+        .founder-info .bio {
+            font-size: 15px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        .milestone-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: var(--primary);
+        }
+        .timeline-item {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        .timeline-dot {
+            width: 16px;
+            height: 16px;
+            background: var(--primary);
+            border-radius: 50%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 10px;
+            z-index: 1;
+        }
+        .timeline-content {
+            width: 45%;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+        }
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-right: 55%;
+        }
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 55%;
+        }
+        .timeline-year {
+            font-size: 14px;
+            color: var(--primary-light);
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .timeline-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .timeline-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        .values-section {
+            padding: 80px 24px;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .value-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+            text-align: center;
+        }
+        .value-card .icon {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+        .value-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .value-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        @media (max-width: 768px) {
+            .founder-card {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .timeline::before {
+                left: 20px;
+            }
+            .timeline-dot {
+                left: 20px;
+            }
+            .timeline-content {
+                width: calc(100% - 50px) !important;
+                margin-left: 50px !important;
+                margin-right: 0 !important;
+            }
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">造梦空间</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">首页</a>
+                <a href="scripts.html" class="nav-link">剧本市场</a>
+                <a href="creator.html" class="nav-link">创作者</a>
+                <a href="partner.html" class="nav-link">景区合作</a>
+                <a href="about.html" class="nav-link active">关于我们</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="page-title">关于造梦空间</h1>
+        <p class="page-subtitle">让每个人成为故事的主角</p>
+    </section>
+
+    <section class="story-section">
+        <div class="story-content">
+            <h2>我们的故事</h2>
+            <p>造梦空间诞生于一个简单的信念：旅行不该只是"看"风景，而应该是"走进"故事。</p>
+            <p>创始人朱彬，一位拥有10年全国穷游经历的旅行者，在无数次旅途中发现：最难忘的不是景点打卡，而是那些偶然的际遇、意想不到的惊喜、以及与陌生人协作创造回忆的时刻。</p>
+            <p>于是，造梦空间诞生了。我们用剧本串联故事，用实景还原场景，用真人NPC演绎角色，让每一位旅行者都能化身宋朝侦探、未来特工、武林侠客，在真实的世界中体验一场沉浸式冒险。</p>
+            <p>这不仅是一种新的旅行方式，更是一次文旅产业的重构。我们相信，每个人都是天生的故事主角，只是在等待一个合适的舞台。</p>
+        </div>
+    </section>
+
+    <section class="founder-section">
+        <div class="founder-card">
+            <div class="founder-avatar">👤</div>
+            <div class="founder-info">
+                <h3>朱彬</h3>
+                <div class="title">创始人 & CEO</div>
+                <p class="bio">
+                    连续创业者，10年全国穷游经历，沉浸式体验设计专家。曾主导矿山项目收购运营管理，兼具旅游行业洞察与实业管理经验。热爱故事，热爱冒险，相信每个人心中都有一个"造梦空间"。
+                    <br><br>
+                    📞 166-4639-2777<br>
+                    📧 aga3@163.com
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="milestone-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">发展历程</span>
+                <h2 class="section-title">里程碑</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024 Q1</div>
+                        <div class="timeline-title">项目启动</div>
+                        <div class="timeline-desc">完成核心团队组建，启动产品设计</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024 Q3</div>
+                        <div class="timeline-title">MVP上线</div>
+                        <div class="timeline-desc">首个剧本在北京胡同区落地测试</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025 Q1</div>
+                        <div class="timeline-title">种子轮完成</div>
+                        <div class="timeline-desc">完成种子轮融资，合作景区达5家</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025 Q4</div>
+                        <div class="timeline-title">目标：10家景区</div>
+                        <div class="timeline-desc">拓展至10家合作景区，累计体验用户10万+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">核心价值观</span>
+                <h2 class="section-title">我们相信的事</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="icon">✨</div>
+                    <h3>人人可创作</h3>
+                    <p>不需要专业背景，每个人都能成为故事创作者</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon">🤝</div>
+                    <h3>多方共赢</h3>
+                    <p>创作者、景区、用户三方受益的生态模型</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon">🛡️</div>
+                    <h3>安全第一</h3>
+                    <p>首创安全押金机制，让体验安心无忧</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 造梦空间 - 沉浸式实景旅游体验平台</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

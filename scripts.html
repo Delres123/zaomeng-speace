@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>剧本市场 - 造梦空间</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .page-header {
+            padding: 120px 24px 60px;
+            background: linear-gradient(135deg, rgba(108, 92, 231, 0.2), rgba(253, 121, 168, 0.1));
+            text-align: center;
+        }
+        .page-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .page-subtitle {
+            font-size: 16px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .scripts-section {
+            padding: 60px 24px 100px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .filter-bar {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+        .scripts-grid-large {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 24px;
+        }
+        .script-card-large {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .script-card-large:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-lg);
+        }
+        .script-card-large .script-image {
+            height: 200px;
+        }
+        .script-card-large .script-info {
+            padding: 24px;
+        }
+        .script-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        .script-tag {
+            padding: 4px 10px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50px;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        .load-more {
+            text-align: center;
+            margin-top: 48px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">造梦空间</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">首页</a>
+                <a href="scripts.html" class="nav-link active">剧本市场</a>
+                <a href="creator.html" class="nav-link">创作者</a>
+                <a href="partner.html" class="nav-link">景区合作</a>
+                <a href="about.html" class="nav-link">关于我们</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-outline">登录</button>
+                <button class="btn-primary">立即体验</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 页面头部 -->
+    <section class="page-header">
+        <h1 class="page-title">剧本市场</h1>
+        <p class="page-subtitle">历史探秘、科幻冒险、悬疑推理、亲子互动，精选剧本等你来挑战</p>
+    </section>
+
+    <!-- 剧本列表 -->
+    <section class="scripts-section">
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">全部剧本</button>
+            <button class="filter-btn" data-filter="history">🏛️ 历史探秘</button>
+            <button class="filter-btn" data-filter="scifi">🚀 科幻冒险</button>
+            <button class="filter-btn" data-filter="mystery">🔍 悬疑推理</button>
+            <button class="filter-btn" data-filter="family">👨‍👩‍👧 亲子互动</button>
+            <button class="filter-btn" data-filter="romance">💕 浪漫剧情</button>
+        </div>
+
+        <div class="scripts-grid-large">
+            <!-- 剧本1 -->
+            <div class="script-card-large" data-category="history">
+                <div class="script-image">
+                    <div class="script-image-placeholder history">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <div class="script-badge">热门</div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">历史探秘</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 3-4小时</span>
+                    </div>
+                    <h3 class="script-title">古城谜案</h3>
+                    <p class="script-desc">宋朝汴京城，一位官员深夜离奇失踪，化身民间侦探破解迷局</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#宋代背景</span>
+                        <span class="script-tag">#团队协作</span>
+                        <span class="script-tag">#汉服体验</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(1.2k评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥198</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本2 -->
+            <div class="script-card-large" data-category="history">
+                <div class="script-image">
+                    <div class="script-image-placeholder palace">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="script-badge new">新上线</div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">历史探秘</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 2-3小时</span>
+                    </div>
+                    <h3 class="script-title">故宫钟表密室</h3>
+                    <p class="script-desc">光绪年间故宫钟表馆，镇馆之宝突然停止运转的神秘案件</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#清宫题材</span>
+                        <span class="script-tag">#机械谜题</span>
+                        <span class="script-tag">#实景还原</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(800评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥168</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本3 -->
+            <div class="script-card-large" data-category="scifi">
+                <div class="script-image">
+                    <div class="script-image-placeholder scifi">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">科幻冒险</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 3-4小时</span>
+                    </div>
+                    <h3 class="script-title">未来特工：代号X</h3>
+                    <p class="script-desc">2150年，地球遭遇外星入侵，化身前沿特工执行绝密任务</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#科幻未来</span>
+                        <span class="script-tag">#AR增强</span>
+                        <span class="script-tag">#团队对战</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(600评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥258</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本4 -->
+            <div class="script-card-large" data-category="mystery">
+                <div class="script-image">
+                    <div class="script-image-placeholder mystery">
+                        <i class="fas fa-user-secret"></i>
+                    </div>
+                    <div class="script-badge">悬疑</div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">悬疑推理</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 2-3小时</span>
+                    </div>
+                    <h3 class="script-title">古镇江湖恩仇</h3>
+                    <p class="script-desc">明清古镇深夜，命案连连，各方势力暗流涌动</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#武侠江湖</span>
+                        <span class="script-tag">#推理烧脑</span>
+                        <span class="script-tag">#实景古镇</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.6</span>
+                            <span class="rating-count">(950评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥188</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本5 -->
+            <div class="script-card-large" data-category="family">
+                <div class="script-image">
+                    <div class="script-image-placeholder family">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <div class="script-badge">亲子</div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">亲子互动</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 2小时</span>
+                    </div>
+                    <h3 class="script-title">魔法森林奇遇</h3>
+                    <p class="script-desc">跟随精灵指引，在森林中寻找失落的魔法宝石</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#童话冒险</span>
+                        <span class="script-tag">#亲子互动</span>
+                        <span class="script-tag">#自然教育</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="rating-count">(2k评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥128</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本6 -->
+            <div class="script-card-large" data-category="history">
+                <div class="script-image">
+                    <div class="script-image-placeholder tang">
+                        <i class="fas fa-dharmachakra"></i>
+                    </div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">历史探秘</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 3小时</span>
+                    </div>
+                    <h3 class="script-title">盛唐风云录</h3>
+                    <p class="script-desc">长安城大明宫，皇帝突遇危机，你能否力挽狂澜？</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#盛唐文化</span>
+                        <span class="script-tag">#宫廷剧情</span>
+                        <span class="script-tag">#角色扮演</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.7</span>
+                            <span class="rating-count">(450评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥218</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本7 -->
+            <div class="script-card-large" data-category="romance">
+                <div class="script-image">
+                    <div class="script-image-placeholder romance">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="script-badge">情侣</div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">浪漫剧情</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 2小时</span>
+                    </div>
+                    <h3 class="script-title">西湖情缘</h3>
+                    <p class="script-desc">断桥残雪，西湖美景，一段跨越千年的浪漫爱情</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#爱情故事</span>
+                        <span class="script-tag">#情侣专享</span>
+                        <span class="script-tag">#西湖实景</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                            <span class="rating-count">(1.5k评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥198</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 剧本8 -->
+            <div class="script-card-large" data-category="mystery">
+                <div class="script-image">
+                    <div class="script-image-placeholder mystery2">
+                        <i class="fas fa-ghost"></i>
+                    </div>
+                </div>
+                <div class="script-info">
+                    <div class="script-meta">
+                        <span class="script-category">悬疑推理</span>
+                        <span class="script-duration"><i class="far fa-clock"></i> 3小时</span>
+                    </div>
+                    <h3 class="script-title">民国迷影</h3>
+                    <p class="script-desc">1930年代上海滩，名媛失踪案背后的惊天阴谋</p>
+                    <div class="script-tags">
+                        <span class="script-tag">#民国上海</span>
+                        <span class="script-tag">#谍战元素</span>
+                        <span class="script-tag">#沉浸剧场</span>
+                    </div>
+                    <div class="script-footer">
+                        <div class="script-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.5</span>
+                            <span class="rating-count">(380评价)</span>
+                        </div>
+                        <div class="script-price">
+                            <span class="price-current">¥238</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="load-more">
+            <button class="btn-outline btn-large">加载更多剧本</button>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">造梦空间</span>
+                    </a>
+                    <p class="footer-tagline">让每个人成为故事的主角</p>
+                </div>
+                <div class="footer-links">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="scripts.html">剧本市场</a></li>
+                        <li><a href="creator.html">创作者工具</a></li>
+                        <li><a href="partner.html">景区合作</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="about.html">公司简介</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                        <li><a href="investor.html">投资人专区</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 造梦空间 - 沉浸式实景旅游体验平台</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <style>
+        .script-image-placeholder.romance { background: linear-gradient(135deg, #fd79a8, #e84393); }
+        .script-image-placeholder.mystery2 { background: linear-gradient(135deg, #2d3436, #636e72); }
+    </style>
+</body>
+</html>

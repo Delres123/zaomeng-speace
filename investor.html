@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投资人专区 - 造梦空间</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .page-header {
+            padding: 120px 24px 80px;
+            background: linear-gradient(135deg, rgba(253, 203, 110, 0.2), rgba(108, 92, 231, 0.15));
+            text-align: center;
+        }
+        .page-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .page-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .funding-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .funding-card {
+            max-width: 800px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, rgba(253, 203, 110, 0.15), rgba(253, 121, 168, 0.1));
+            border: 1px solid rgba(253, 203, 110, 0.3);
+            border-radius: var(--radius-xl);
+            padding: 48px;
+            text-align: center;
+        }
+        .funding-badge {
+            display: inline-block;
+            padding: 8px 24px;
+            background: var(--gold);
+            color: #1a1a2e;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 50px;
+            margin-bottom: 20px;
+        }
+        .funding-amount {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 48px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--gold), #f39c12);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+        .funding-equity {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+        }
+        .use-section {
+            padding: 80px 24px;
+        }
+        .use-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .use-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            text-align: center;
+        }
+        .use-percent {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+        .use-label {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .use-desc {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .market-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .market-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+        }
+        .market-card h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--primary-light);
+        }
+        .market-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+        .advantage-section {
+            padding: 80px 24px;
+        }
+        .advantage-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .advantage-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+            padding: 24px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            transition: var(--transition);
+        }
+        .advantage-item:hover {
+            border-color: var(--primary);
+        }
+        .advantage-num {
+            width: 36px;
+            height: 36px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .advantage-text h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .advantage-text p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        .contact-section {
+            padding: 80px 24px;
+            background: linear-gradient(135deg, rgba(108, 92, 231, 0.2), rgba(253, 203, 110, 0.1));
+            text-align: center;
+        }
+        .contact-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .contact-desc {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+        .contact-item {
+            font-size: 16px;
+            color: var(--text-primary);
+        }
+        .contact-item i {
+            margin-right: 8px;
+            color: var(--gold);
+        }
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, var(--gold), #f39c12);
+            color: #1a1a2e;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(253, 203, 110, 0.4);
+        }
+        @media (max-width: 768px) {
+            .use-grid, .market-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">造梦空间</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">首页</a>
+                <a href="scripts.html" class="nav-link">剧本市场</a>
+                <a href="creator.html" class="nav-link">创作者</a>
+                <a href="partner.html" class="nav-link">景区合作</a>
+                <a href="about.html" class="nav-link">关于我们</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="page-title">投资人专区</h1>
+        <p class="page-subtitle">天使轮融资 · 共创沉浸式文旅新赛道</p>
+    </section>
+
+    <section class="funding-section">
+        <div class="funding-card">
+            <div class="funding-badge">天使轮融资</div>
+            <div class="funding-amount">¥500万</div>
+            <div class="funding-equity">释放股权 10-15%（含期权池）</div>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <button class="btn-gold btn-large"><i class="fas fa-envelope"></i> 联系创始人</button>
+                <button class="btn-outline-white btn-large"><i class="fas fa-file-alt"></i> 查看完整BP</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">资金用途</span>
+                <h2 class="section-title">500万融资分配</h2>
+            </div>
+            <div class="use-grid">
+                <div class="use-card">
+                    <div class="use-percent">40%</div>
+                    <div class="use-label">产品研发</div>
+                    <div class="use-desc">APP开发、剧本编辑器、AR技术</div>
+                </div>
+                <div class="use-card">
+                    <div class="use-percent">30%</div>
+                    <div class="use-label">团队建设</div>
+                    <div class="use-desc">核心技术团队、运营团队</div>
+                </div>
+                <div class="use-card">
+                    <div class="use-percent">20%</div>
+                    <div class="use-label">市场推广</div>
+                    <div class="use-desc">用户获取、品牌建设</div>
+                </div>
+                <div class="use-card">
+                    <div class="use-percent">10%</div>
+                    <div class="use-label">运营资金</div>
+                    <div class="use-desc">日常运营、应急储备</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="market-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">市场机会</span>
+                <h2 class="section-title">为什么看好这个赛道</h2>
+            </div>
+            <div class="market-grid">
+                <div class="market-card">
+                    <h3>🎯 万亿文旅市场</h3>
+                    <p>中国文旅市场规模超6万亿，体验式旅游增速超30%，年轻消费群体追求深度体验</p>
+                </div>
+                <div class="market-card">
+                    <h3>📊 剧本杀风口</h3>
+                    <p>剧本杀市场规模突破200亿，用户超3000万，但实景化率不足5%，蓝海市场</p>
+                </div>
+                <div class="market-card">
+                    <h3>🏛️ 景区痛点</h3>
+                    <p>传统景区二次消费占比低、游客停留时间短，急需新内容赋能，合作意愿强烈</p>
+                </div>
+                <div class="market-card">
+                    <h3>💡 技术成熟</h3>
+                    <p>LBS定位、AR增强、AI剧本生成等技术成熟，成本下降，商业化窗口已到</p>
+                </div>
+                <div class="market-card">
+                    <h3>📱 Z世代消费</h3>
+                    <p>95后、00后成为消费主力，社交分享、沉浸体验、个性化定制成为核心需求</p>
+                </div>
+                <div class="market-card">
+                    <h3>🌍 政策支持</h3>
+                    <p>文旅融合国家战略，各地政策扶持沉浸式业态，景区改造补贴力度大</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantage-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">竞争优势</span>
+                <h2 class="section-title">为什么选择我们</h2>
+            </div>
+            <div class="advantage-list">
+                <div class="advantage-item">
+                    <div class="advantage-num">1</div>
+                    <div class="advantage-text">
+                        <h4>行业首创安全押金机制</h4>
+                        <p>解决实景剧本体验安全隐患，建立行业信任标准，降低用户和景区顾虑</p>
+                    </div>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-num">2</div>
+                    <div class="advantage-text">
+                        <h4>创作者生态闭环</h4>
+                        <p>60-70%高分成吸引优质创作者，形成内容壁垒，UGC+PGC双轮驱动</p>
+                    </div>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-num">3</div>
+                    <div class="advantage-text">
+                        <h4>景区直连资源</h4>
+                        <p>已达成5家意向合作景区，快速复制模式已验证，区域扩张成本低</p>
+                    </div>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-num">4</div>
+                    <div class="advantage-text">
+                        <h4>创始人行业洞察</h4>
+                        <p>10年穷游经历+矿山项目运营经验，兼具用户视角和商业管理能力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <h2 class="contact-title">期待与您交流</h2>
+        <p class="contact-desc">我们正在寻找志同道合的合作伙伴，共同打造沉浸式文旅新体验</p>
+        <div class="contact-info">
+            <div class="contact-item"><i class="fas fa-phone"></i> 166-4639-2777</div>
+            <div class="contact-item"><i class="fas fa-envelope"></i> aga3@163.com</div>
+            <div class="contact-item"><i class="fas fa-user"></i> 朱彬（创始人）</div>
+        </div>
+        <button class="download-btn"><i class="fas fa-file-pdf"></i> 下载完整商业计划书</button>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 造梦空间 - 沉浸式实景旅游体验平台</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

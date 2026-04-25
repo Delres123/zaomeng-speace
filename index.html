@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>造梦空间 - 沉浸式实景旅游体验平台</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">造梦空间</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">首页</a>
+                <a href="#features" class="nav-link">特色</a>
+                <a href="#scripts" class="nav-link">剧本市场</a>
+                <a href="#creator" class="nav-link">创作者</a>
+                <a href="#partner" class="nav-link">景区合作</a>
+                <a href="#about" class="nav-link">关于我们</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn-outline">登录</button>
+                <button class="btn-primary">立即体验</button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero 区域 -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="floating-elements">
+                <div class="float-element elem-1">🎭</div>
+                <div class="float-element elem-2">🏯</div>
+                <div class="float-element elem-3">🔮</div>
+                <div class="float-element elem-4">⚔️</div>
+                <div class="float-element elem-5">📜</div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">沉浸式实景旅游新体验</div>
+            <h1 class="hero-title">
+                让每个人成为<br>
+                <span class="gradient-text">故事的主角</span>
+            </h1>
+            <p class="hero-subtitle">
+                在真实场景中化身宋朝侦探、未来特工、武林侠客<br>
+                与真人NPC互动，解开剧情谜题，创造独特旅行记忆
+            </p>
+            <div class="hero-actions">
+                <button class="btn-primary btn-large">
+                    <i class="fas fa-play-circle"></i>
+                    开始探索剧本
+                </button>
+                <button class="btn-glass btn-large">
+                    <i class="fas fa-video"></i>
+                    观看演示视频
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50">0</span>+
+                    <span class="stat-label">精品剧本</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span>+
+                    <span class="stat-label">合作景区</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10000">0</span>+
+                    <span class="stat-label">体验用户</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#features">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 特色功能区 -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">核心特色</span>
+                <h2 class="section-title">不一样的旅行体验</h2>
+                <p class="section-desc">剧本驱动 × 实景沉浸 × 社交互动，打造全新文旅模式</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3>剧本驱动</h3>
+                    <p>手机APP接收任务提示，通过文字/语音/定位引导剧情发展，每一步都是故事的一部分</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3>实景体验</h3>
+                    <p>在真实的历史街区、古镇、景区中探索，场景即舞台，每个角落都藏着线索</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>真人NPC</h3>
+                    <p>专业演员化身剧情角色，与你实时互动，让故事更加生动真实</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>安全保障</h3>
+                    <p>行业首创剧本安全保险押金机制，LBS定位追踪，偏离路线即时提醒</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>人人可创作</h3>
+                    <p>开放创作工具，支持个人/团队上传原创剧本，收益分成高达70%</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>社交裂变</h3>
+                    <p>邀请好友一起玩，分享体验得奖励，让旅行变成社交话题</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 剧本市场 -->
+    <section id="scripts" class="scripts">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">剧本市场</span>
+                <h2 class="section-title">精选沉浸式剧本</h2>
+                <p class="section-desc">历史探秘、科幻冒险、悬疑推理、亲子互动，总有一款适合你</p>
+            </div>
+            
+            <div class="script-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="history">历史探秘</button>
+                <button class="filter-btn" data-filter="scifi">科幻冒险</button>
+                <button class="filter-btn" data-filter="mystery">悬疑推理</button>
+                <button class="filter-btn" data-filter="family">亲子互动</button>
+            </div>
+            
+            <div class="scripts-grid">
+                <!-- 剧本卡片1 -->
+                <div class="script-card" data-category="history">
+                    <div class="script-image">
+                        <div class="script-image-placeholder history">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <div class="script-badge">热门</div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">历史探秘</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 3-4小时</span>
+                        </div>
+                        <h3 class="script-title">古城谜案</h3>
+                        <p class="script-desc">宋朝汴京城，一位官员深夜离奇失踪，化身民间侦探破解迷局</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="rating-count">(1.2k评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥198</span>
+                                <span class="price-original">¥238</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 剧本卡片2 -->
+                <div class="script-card" data-category="history">
+                    <div class="script-image">
+                        <div class="script-image-placeholder palace">
+                            <i class="fas fa-crown"></i>
+                        </div>
+                        <div class="script-badge new">新上线</div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">历史探秘</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 2-3小时</span>
+                        </div>
+                        <h3 class="script-title">故宫钟表密室</h3>
+                        <p class="script-desc">光绪年间故宫钟表馆，镇馆之宝突然停止运转，乾隆御笔神秘失踪</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(800评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥168</span>
+                                <span class="price-original">¥198</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 剧本卡片3 -->
+                <div class="script-card" data-category="scifi">
+                    <div class="script-image">
+                        <div class="script-image-placeholder scifi">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">科幻冒险</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 3-4小时</span>
+                        </div>
+                        <h3 class="script-title">未来特工：代号X</h3>
+                        <p class="script-desc">2150年，地球遭遇外星入侵，化身前沿特工执行绝密任务</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="rating-count">(600评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥258</span>
+                                <span class="price-original">¥298</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 剧本卡片4 -->
+                <div class="script-card" data-category="mystery">
+                    <div class="script-image">
+                        <div class="script-image-placeholder mystery">
+                            <i class="fas fa-user-secret"></i>
+                        </div>
+                        <div class="script-badge">悬疑</div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">悬疑推理</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 2-3小时</span>
+                        </div>
+                        <h3 class="script-title">古镇江湖恩仇</h3>
+                        <p class="script-desc">明清古镇深夜，命案连连，各方势力暗流涌动，谁是幕后真凶？</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="rating-count">(950评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥188</span>
+                                <span class="price-original">¥228</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 剧本卡片5 -->
+                <div class="script-card" data-category="family">
+                    <div class="script-image">
+                        <div class="script-image-placeholder family">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div class="script-badge">亲子</div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">亲子互动</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 2小时</span>
+                        </div>
+                        <h3 class="script-title">魔法森林奇遇</h3>
+                        <p class="script-desc">跟随精灵指引，在森林中寻找失落的魔法宝石，亲子共度奇幻时光</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="rating-count">(2k评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥128</span>
+                                <span class="price-original">¥168</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 剧本卡片6 -->
+                <div class="script-card" data-category="history">
+                    <div class="script-image">
+                        <div class="script-image-placeholder tang">
+                            <i class="fas fa-dharmachakra"></i>
+                        </div>
+                        <div class="script-overlay">
+                            <button class="btn-preview">预览详情</button>
+                        </div>
+                    </div>
+                    <div class="script-info">
+                        <div class="script-meta">
+                            <span class="script-category">历史探秘</span>
+                            <span class="script-duration"><i class="far fa-clock"></i> 3小时</span>
+                        </div>
+                        <h3 class="script-title">盛唐风云录</h3>
+                        <p class="script-desc">长安城大明宫，皇帝突遇危机，你能否力挽狂澜拯救大唐？</p>
+                        <div class="script-footer">
+                            <div class="script-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="rating-count">(450评价)</span>
+                            </div>
+                            <div class="script-price">
+                                <span class="price-current">¥218</span>
+                                <span class="price-original">¥258</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta">
+                <button class="btn-outline btn-large">查看更多剧本 <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 创作者专区 -->
+    <section id="creator" class="creator">
+        <div class="container">
+            <div class="creator-grid">
+                <div class="creator-content">
+                    <span class="section-tag">创作者专区</span>
+                    <h2 class="section-title">人人都是故事创作者</h2>
+                    <p class="creator-desc">
+                        不需要专业背景，只需要一颗热爱故事的心。造梦空间为创作者提供完整的工具包和变现通道，让你的创意转化为真实的沉浸式体验。
+                    </p>
+                    
+                    <div class="creator-benefits">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>高额收益分成</h4>
+                                <p>创作者获得60-70%流水分成，优质创作者可申请更高比例</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>创作工具包</h4>
+                                <p>提供剧本模板、数据分析工具、用户画像，创作更轻松</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>安全押金保障</h4>
+                                <p>行业首创安全保险押金机制，体验结束无纠纷全额退还</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div class="benefit-text">
+                                <h4>个人工作室</h4>
+                                <p>孵化个人剧本工作室，提供标准化工具包与流量扶持</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="creator-actions">
+                        <button class="btn-primary btn-large">
+                            <i class="fas fa-pen"></i>
+                            成为创作者
+                        </button>
+                        <button class="btn-outline btn-large">了解详情</button>
+                    </div>
+                </div>
+
+                <div class="creator-visual">
+                    <div class="creator-card">
+                        <div class="card-header">
+                            <div class="avatar">
+                                <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=creator1" alt="创作者头像">
+                            </div>
+                            <div class="creator-info">
+                                <span class="creator-name">剧本创作者</span>
+                                <span class="creator-level">
+                                    <i class="fas fa-medal"></i>
+                                    黄金创作者
+                                </span>
+                            </div>
+                        </div>
+                        <div class="card-stats">
+                            <div class="stat">
+                                <span class="stat-value">12</span>
+                                <span class="stat-label">作品数量</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">5.6k</span>
+                                <span class="stat-label">累计体验</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">¥128k</span>
+                                <span class="stat-label">累计收益</span>
+                            </div>
+                        </div>
+                        <div class="card-chart">
+                            <div class="chart-bars">
+                                <div class="bar" style="height: 60%"></div>
+                                <div class="bar" style="height: 80%"></div>
+                                <div class="bar" style="height: 45%"></div>
+                                <div class="bar" style="height: 90%"></div>
+                                <div class="bar" style="height: 70%"></div>
+                                <div class="bar" style="height: 85%"></div>
+                                <div class="bar active" style="height: 95%"></div>
+                            </div>
+                            <span class="chart-label">近7天收益趋势</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 景区合作 -->
+    <section id="partner" class="partner">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">景区合作</span>
+                <h2 class="section-title">为景区赋能，让文化活起来</h2>
+                <p class="section-desc">通过"内容引流+联票分成+长期驻场"模式，帮助景区提升二次消费与游客停留时长</p>
+            </div>
+
+            <div class="partner-benefits">
+                <div class="partner-benefit">
+                    <div class="partner-icon">
+                        <i class="fas fa-ticket-alt"></i>
+                    </div>
+                    <h3>联票分成</h3>
+                    <p>剧本+门票联票模式，平台与景区按比例分成，提升综合收益</p>
+                </div>
+
+                <div class="partner-benefit">
+                    <div class="partner-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>内容定制</h3>
+                    <p>为景区量身定制融入在地文化的专属剧本，打造差异化体验</p>
+                </div>
+
+                <div class="partner-benefit">
+                    <div class="partner-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>客流提升</h3>
+                    <p>通过剧本吸引年轻用户群体，延长游客停留时间，增加消费</p>
+                </div>
+
+                <div class="partner-benefit">
+                    <div class="partner-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>数据支持</h3>
+                    <p>提供用户行为数据分析，帮助景区优化运营策略</p>
+                </div>
+            </div>
+
+            <div class="partner-cta">
+                <button class="btn-primary btn-large">
+                    <i class="fas fa-handshake"></i>
+                    立即合作
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">关于我们</span>
+                    <h2 class="section-title">创始人说</h2>
+                    <blockquote class="founder-quote">
+                        "从小的梦想，就是创造一个让每个人都能成为故事主角的世界。在这里，旅行不仅是看风景，更是'走进历史''扮演英雄''与陌生人协作解谜'的深度体验。"
+                    </blockquote>
+                    <div class="founder-info">
+                        <div class="founder-avatar">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=founder" alt="创始人朱彬">
+                        </div>
+                        <div class="founder-details">
+                            <span class="founder-name">朱彬</span>
+                            <span class="founder-title">造梦空间创始人</span>
+                            <p class="founder-desc">
+                                连续创业者，10年全国穷游经历，沉浸式体验设计专家，曾主导矿山项目收购运营管理，兼具旅游行业洞察与实业管理经验。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="about-stat-card">
+                        <div class="about-stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <div class="about-stat-value">MVP已完成</div>
+                        <div class="about-stat-label">产品阶段</div>
+                    </div>
+                    <div class="about-stat-card">
+                        <div class="about-stat-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="about-stat-value">500万</div>
+                        <div class="about-stat-label">融资目标(天使轮)</div>
+                    </div>
+                    <div class="about-stat-card">
+                        <div class="about-stat-icon">
+                            <i class="fas fa-percentage"></i>
+                        </div>
+                        <div class="about-stat-value">10-15%</div>
+                        <div class="about-stat-label">释放股权</div>
+                    </div>
+                    <div class="about-stat-card">
+                        <div class="about-stat-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="about-stat-value">5家</div>
+                        <div class="about-stat-label">意向合作景区</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 融资信息 -->
+    <section class="funding">
+        <div class="container">
+            <div class="funding-card">
+                <div class="funding-badge">融资计划</div>
+                <h2 class="funding-title">天使轮融资 · 500万元</h2>
+                <p class="funding-desc">
+                    释放10-15%股权（含10-15%期权池用于团队激励）<br>
+                    资金用途：产品研发40% | 团队建设30% | 市场推广20% | 运营资金10%
+                </p>
+                <div class="funding-actions">
+                    <button class="btn-gold btn-large">
+                        <i class="fas fa-envelope"></i>
+                        联系创始人
+                    </button>
+                    <button class="btn-outline-white btn-large">
+                        <i class="fas fa-file-alt"></i>
+                        查看完整BP
+                    </button>
+                </div>
+                <div class="funding-contact">
+                    <span><i class="fas fa-phone"></i> 166-4639-2777</span>
+                    <span><i class="fas fa-envelope"></i> aga3@163.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">造梦空间</span>
+                    </a>
+                    <p class="footer-tagline">让每个人成为故事的主角</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-douyin"></i></a>
+                        <a href="#"><i class="fab fa-bilibili"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="#">剧本市场</a></li>
+                        <li><a href="#">创作者工具</a></li>
+                        <li><a href="#">景区合作</a></li>
+                        <li><a href="#">会员服务</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>支持帮助</h4>
+                    <ul>
+                        <li><a href="#">常见问题</a></li>
+                        <li><a href="#">用户指南</a></li>
+                        <li><a href="#">安全须知</a></li>
+                        <li><a href="#">意见反馈</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">公司简介</a></li>
+                        <li><a href="#">加入团队</a></li>
+                        <li><a href="#">媒体报道</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>联系我们</h4>
+                    <p><i class="fas fa-phone"></i> 166-4639-2777</p>
+                    <p><i class="fas fa-envelope"></i> aga3@163.com</p>
+                    <div class="footer-qr">
+                        <div class="qr-placeholder">
+                            <i class="fas fa-qrcode"></i>
+                            <span>扫码关注</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 造梦空间 - 沉浸式实景旅游体验平台 | 保留所有权利</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span>菜单</span>
+            <button class="mobile-menu-close">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-nav-link">首页</a>
+            <a href="#features" class="mobile-nav-link">特色</a>
+            <a href="#scripts" class="mobile-nav-link">剧本市场</a>
+            <a href="#creator" class="mobile-nav-link">创作者</a>
+            <a href="#partner" class="mobile-nav-link">景区合作</a>
+            <a href="#about" class="mobile-nav-link">关于我们</a>
+        </div>
+        <div class="mobile-menu-footer">
+            <button class="btn-outline">登录</button>
+            <button class="btn-primary">立即体验</button>
+        </div>
+    </div>
+
+    <!-- 模态框：剧本预览 -->
+    <div class="modal" id="scriptModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header">
+                <div class="modal-image">
+                    <div class="modal-image-placeholder">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                </div>
+                <div class="modal-meta">
+                    <span class="modal-category">历史探秘</span>
+                    <h2 class="modal-title">古城谜案</h2>
+                    <div class="modal-rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.8</span>
+                        <span class="rating-count">(1.2k评价)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3><i class="fas fa-book-open"></i> 剧本简介</h3>
+                    <p>宋朝汴京城，一位官员深夜离奇失踪。玩家化身民间侦探，通过走访四合院居民、破解密信线索，在真实胡同场景中找回真相。融合宋代市井文化，让玩家体验一把当宋代名侦探的感觉。</p>
+                </div>
+                <div class="modal-section">
+                    <h3><i class="fas fa-map-marker-alt"></i> 体验地点</h3>
+                    <p>北京·胡同区合作场地（原清代四合院改造的文旅空间）</p>
+                </div>
+                <div class="modal-section">
+                    <h3><i class="fas fa-clock"></i> 时长与人数</h3>
+                    <p>3-4小时 | 4-8人 | 含汉服体验</p>
+                </div>
+                <div class="modal-section">
+                    <h3><i class="fas fa-list-ul"></i> 体验流程</h3>
+                    <ol>
+                        <li>换上汉服，领取角色卡</li>
+                        <li>APP接收第一条任务</li>
+                        <li>与真人NPC对话收集线索</li>
+                        <li>根据定位提示前往下一场景</li>
+                        <li>破解最终谜题，指认真凶</li>
+                        <li>结局揭晓，合影留念</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <div class="modal-price">
+                    <span class="price-current">¥198</span>
+                    <span class="price-original">¥238</span>
+                    <span class="price-tip">新人首单立减40元</span>
+                </div>
+                <button class="btn-primary btn-large">
+                    <i class="fas fa-calendar-check"></i>
+                    立即预订
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

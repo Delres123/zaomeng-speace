@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>景区合作 - 造梦空间</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .page-header {
+            padding: 120px 24px 80px;
+            background: linear-gradient(135deg, rgba(0, 184, 148, 0.2), rgba(108, 92, 231, 0.1));
+            text-align: center;
+        }
+        .page-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .page-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .coop-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .coop-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .coop-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .coop-card:hover {
+            border-color: var(--success);
+            transform: translateY(-4px);
+        }
+        .coop-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--success), #55efc4);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin: 0 auto 20px;
+        }
+        .coop-card h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .coop-card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .cases-section {
+            padding: 80px 24px;
+        }
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .case-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+        }
+        .case-header {
+            padding: 24px;
+            background: linear-gradient(135deg, rgba(108, 92, 231, 0.2), rgba(0, 184, 148, 0.1));
+        }
+        .case-name {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .case-location {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+        .case-body {
+            padding: 24px;
+        }
+        .case-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .case-stat {
+            text-align: center;
+            padding: 12px;
+            background: rgba(255,255,255,0.03);
+            border-radius: var(--radius-md);
+        }
+        .case-stat .value {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--success);
+        }
+        .case-stat .label {
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        .case-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        .form-section {
+            padding: 80px 24px;
+            background: var(--bg-secondary);
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            padding: 40px;
+        }
+        .form-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            color: var(--text-primary);
+            font-size: 14px;
+            transition: var(--transition);
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--success), #55efc4);
+            border: none;
+            border-radius: var(--radius-lg);
+            color: #1a1a2e;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(0, 184, 148, 0.4);
+        }
+        @media (max-width: 768px) {
+            .coop-grid, .cases-grid {
+                grid-template-columns: 1fr;
+            }
+            .case-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">造梦空间</span>
+            </a>
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">首页</a>
+                <a href="scripts.html" class="nav-link">剧本市场</a>
+                <a href="creator.html" class="nav-link">创作者</a>
+                <a href="partner.html" class="nav-link active">景区合作</a>
+                <a href="about.html" class="nav-link">关于我们</a>
+            </div>
+            <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="page-title">景区合作伙伴</h1>
+        <p class="page-subtitle">通过"内容引流+联票分成+长期驻场"模式，帮助景区提升二次消费与游客停留时长</p>
+    </section>
+
+    <section class="coop-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">合作价值</span>
+                <h2 class="section-title">为景区赋能，让文化活起来</h2>
+            </div>
+            <div class="coop-grid">
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-ticket-alt"></i></div>
+                    <h3>联票分成</h3>
+                    <p>剧本+门票联票模式，平台与景区按比例分成，提升综合收益</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-palette"></i></div>
+                    <h3>内容定制</h3>
+                    <p>为景区量身定制融入在地文化的专属剧本，打造差异化体验</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-user-friends"></i></div>
+                    <h3>客流提升</h3>
+                    <p>通过剧本吸引年轻用户群体，延长游客停留时间，增加二次消费</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>数据支持</h3>
+                    <p>提供用户行为数据分析，帮助景区优化运营策略</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-store"></i></div>
+                    <h3>驻场运营</h3>
+                    <p>优质剧本长期驻场，提供稳定的体验收益</p>
+                </div>
+                <div class="coop-card">
+                    <div class="coop-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>品牌曝光</h3>
+                    <p>平台流量扶持，景区品牌故事全网传播</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cases-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">成功案例</span>
+                <h2 class="section-title">合作景区效果展示</h2>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-name">杭州宋城景区</div>
+                        <div class="case-location">📍 浙江杭州</div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-stats">
+                            <div class="case-stat">
+                                <div class="value">+35%</div>
+                                <div class="label">停留时长</div>
+                            </div>
+                            <div class="case-stat">
+                                <div class="value">+28%</div>
+                                <div class="label">二次消费</div>
+                            </div>
+                            <div class="case-stat">
+                                <div class="value">12k+</div>
+                                <div class="label">体验人次</div>
+                            </div>
+                        </div>
+                        <p class="case-desc">定制"大宋惊案录"剧本，深度融合宋代文化，带动年轻游客增长40%</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-name">北京胡同文化区</div>
+                        <div class="case-location">📍 北京</div>
+                    </div>
+                    <div class="case-body">
+                        <div class="case-stats">
+                            <div class="case-stat">
+                                <div class="value">+42%</div>
+                                <div class="label">停留时长</div>
+                            </div>
+                            <div class="case-stat">
+                                <div class="value">+33%</div>
+                                <div class="label">二次消费</div>
+                            </div>
+                            <div class="case-stat">
+                                <div class="value">8k+</div>
+                                <div class="label">体验人次</div>
+                            </div>
+                        </div>
+                        <p class="case-desc">"古城谜案"剧本落地，真实四合院场景沉浸式体验，好评率98%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="form-container">
+            <h2 class="form-title">申请景区合作</h2>
+            <form>
+                <div class="form-group">
+                    <label>景区名称</label>
+                    <input type="text" placeholder="请输入景区名称">
+                </div>
+                <div class="form-group">
+                    <label>联系人姓名</label>
+                    <input type="text" placeholder="请输入联系人姓名">
+                </div>
+                <div class="form-group">
+                    <label>联系电话</label>
+                    <input type="tel" placeholder="请输入联系电话">
+                </div>
+                <div class="form-group">
+                    <label>景区类型</label>
+                    <select>
+                        <option>历史文化景区</option>
+                        <option>自然风景区</option>
+                        <option>古镇古街</option>
+                        <option>主题乐园</option>
+                        <option>其他</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>合作意向说明</label>
+                    <textarea placeholder="请简要说明合作意向"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">提交合作申请</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 造梦空间 - 沉浸式实景旅游体验平台</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
